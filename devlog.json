@@ -149,53 +149,123 @@
       "image_caption": "1 GHz horn anten projesinin çift kanatçıklı anten tasarımı. Büyük görüntülemek için görsele tıkla."
     },
     {
-      "id": "raspberry-pi-pico-rgb-led",
-      "title": "Potansiyometre Kontrollü RGB LED | Raspberry Pi Pico",
+      "id": "gomulu-sistemler-odevleri",
+      "title": "Gömülü Sistemler Ödevleri",
       "category": "Gömülü Sistemler",
-      "symbol": "💡",
-      "short_description": "Raspberry Pi Pico, ADC ve PWM kullanarak potansiyometre konumuna göre kırmızı, yeşil ve mavi arasında geçiş yapan RGB LED uygulaması.",
-      "description": "Raspberry Pi Pico kullanılarak geliştirilen bu projede, potansiyometre aracılığıyla RGB LED'in renk kontrolü gerçekleştirilmektedir. Potansiyometreden alınan analog sinyal, mikrodenetleyicinin ADC birimi tarafından okunarak dijital verilere dönüştürülür. Elde edilen değerlere göre PWM sinyalleri kullanılarak RGB LED'in renk kanalları kontrol edilir. Potansiyometrenin konumuna bağlı olarak kırmızı, yeşil ve mavi renkler arasında yumuşak geçişler sağlanır. Proje, MicroPython programlama dili kullanılarak geliştirilmiş olup analog veri okuma ve PWM tabanlı LED kontrolünün temel prensiplerini göstermektedir.",
+      "symbol": "🔌",
       "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-circuit.jpg",
-      "image_heading": "Gerçek Devre Fotoğrafı",
-      "image_alt": "Raspberry Pi Pico, potansiyometre ve RGB LED breadboard uygulaması",
-      "image_caption": "Breadboard üzerinde kurulan Raspberry Pi Pico ve RGB LED devresi.",
-      "gallery": [
+      "short_description": "Gömülü sistemler dersi kapsamında hazırlanan uygulamalar, gerçek devre fotoğrafları, Fritzing şemaları ve MicroPython kaynak kodları.",
+      "description": "EEE 313 Gömülü Sistemlere Giriş dersi kapsamında hazırlanan uygulamaları inceleyebilir, devre şemalarını ve kaynak kodlarını eğitim amacıyla kullanabilirsin.",
+      "assignments": [
         {
-          "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-fritzing.png",
-          "heading": "Fritzing Devre Şeması",
-          "caption": "Raspberry Pi Pico ile potansiyometre ve ortak anot RGB LED bağlantıları."
-        }
-      ],
-      "downloads": [
-        {
-          "label": "MicroPython Kaynak Kodu (.py)",
-          "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/rgb-led-micropython.py",
-          "filename": "rgb-led-micropython.py"
+          "id": "raspberry-pi-pico-rgb-led",
+          "title": "Potansiyometre Kontrollü RGB LED | Raspberry Pi Pico",
+          "category": "Gömülü Sistemler",
+          "symbol": "💡",
+          "short_description": "Raspberry Pi Pico, ADC ve PWM kullanarak potansiyometre konumuna göre kırmızı, yeşil ve mavi arasında geçiş yapan RGB LED uygulaması.",
+          "description": "Raspberry Pi Pico kullanılarak geliştirilen bu projede, potansiyometre aracılığıyla RGB LED'in renk kontrolü gerçekleştirilmektedir. Potansiyometreden alınan analog sinyal, mikrodenetleyicinin ADC birimi tarafından okunarak dijital verilere dönüştürülür. Elde edilen değerlere göre PWM sinyalleri kullanılarak RGB LED'in renk kanalları kontrol edilir. Potansiyometrenin konumuna bağlı olarak kırmızı, yeşil ve mavi renkler arasında yumuşak geçişler sağlanır. Proje, MicroPython programlama dili kullanılarak geliştirilmiş olup analog veri okuma ve PWM tabanlı LED kontrolünün temel prensiplerini göstermektedir.",
+          "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-circuit.jpg",
+          "image_heading": "Gerçek Devre Fotoğrafı",
+          "image_alt": "Raspberry Pi Pico, potansiyometre ve RGB LED breadboard uygulaması",
+          "image_caption": "Breadboard üzerinde kurulan Raspberry Pi Pico ve RGB LED devresi.",
+          "gallery": [
+            {
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-fritzing.png",
+              "heading": "Fritzing Devre Şeması",
+              "caption": "Raspberry Pi Pico ile potansiyometre ve ortak anot RGB LED bağlantıları."
+            }
+          ],
+          "downloads": [
+            {
+              "label": "MicroPython Kaynak Kodu (.py)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/rgb-led-micropython.py",
+              "filename": "rgb-led-micropython.py"
+            },
+            {
+              "label": "Fritzing Devre Dosyası (.fzz)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/rgb-led-fritzing.fzz",
+              "filename": "rgb-led-fritzing.fzz"
+            }
+          ],
+          "topics": [
+            "Raspberry Pi Pico",
+            "MicroPython",
+            "ADC (GP26)",
+            "PWM (GP16, GP17, GP18)",
+            "Ortak anot RGB LED",
+            "Potansiyometre",
+            "Thonny IDE",
+            "Fritzing"
+          ],
+          "sections": [
+            {
+              "heading": "Çalışma Prensibi",
+              "text": "Potansiyometre GP26 üzerindeki ADC girişinden 16 bit değer olarak okunur. Değer 0–2 aralığına ölçeklenir; ilk yarıda kırmızıdan yeşile, ikinci yarıda yeşilden maviye geçiş hesaplanır. PWM görev döngüleri ortak anot bağlantısı için terslenir."
+            },
+            {
+              "heading": "Donanım ve Yazılım",
+              "text": "Raspberry Pi Pico, ortak anot RGB LED, potansiyometre, breadboard ve bağlantı kabloları kullanılmıştır. Program Thonny IDE üzerinden MicroPython ile geliştirilmiştir. PWM frekansı 1 kHz, döngü bekleme süresi 20 ms olarak ayarlanmıştır."
+            }
+          ]
         },
         {
-          "label": "Fritzing Devre Dosyası (.fzz)",
-          "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/rgb-led-fritzing.fzz",
-          "filename": "rgb-led-fritzing.fzz"
-        }
-      ],
-      "topics": [
-        "Raspberry Pi Pico",
-        "MicroPython",
-        "ADC (GP26)",
-        "PWM (GP16, GP17, GP18)",
-        "Ortak anot RGB LED",
-        "Potansiyometre",
-        "Thonny IDE",
-        "Fritzing"
-      ],
-      "sections": [
-        {
-          "heading": "Çalışma Prensibi",
-          "text": "Potansiyometre GP26 üzerindeki ADC girişinden 16 bit değer olarak okunur. Değer 0–2 aralığına ölçeklenir; ilk yarıda kırmızıdan yeşile, ikinci yarıda yeşilden maviye geçiş hesaplanır. PWM görev döngüleri ortak anot bağlantısı için terslenir."
-        },
-        {
-          "heading": "Donanım ve Yazılım",
-          "text": "Raspberry Pi Pico, ortak anot RGB LED, potansiyometre, breadboard ve bağlantı kabloları kullanılmıştır. Program Thonny IDE üzerinden MicroPython ile geliştirilmiştir. PWM frekansı 1 kHz, döngü bekleme süresi 20 ms olarak ayarlanmıştır."
+          "id": "hexadecimal-sayac",
+          "title": "7 Segment Display ile İleri-Geri Hexadecimal Sayaç",
+          "category": "Gömülü Sistemler",
+          "symbol": "🔢",
+          "short_description": "İki buton ile 00–1F arasında ileri ve geri sayım yapan Raspberry Pi Pico uygulaması.",
+          "description": "EEE 313 Gömülü Sistemlere Giriş dersi kapsamında geliştirilen uygulamanın amacı, ortak anot 7 segment göstergede hexadecimal sayıların iki buton ile kontrol edilmesidir. Her basış sayacı yalnızca bir kez artırır veya azaltır; butona basılı tutulduğunda sayım tekrarlanmaz.",
+          "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/hexadecimal-sayac-devre.jpg",
+          "image_heading": "Gerçek Devre Fotoğrafı",
+          "image_alt": "Raspberry Pi Pico ve iki basamaklı 7 segment sayaç devresi",
+          "image_caption": "Breadboard üzerinde kurulan 7 segment sayaç devresi.",
+          "gallery": [
+            {
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/hexadecimal-sayac-fritzing.png",
+              "heading": "Fritzing Devre Şeması",
+              "caption": "Raspberry Pi Pico, ortak anot 7 segment gösterge ve iki butonun bağlantıları."
+            }
+          ],
+          "downloads": [
+            {
+              "label": "MicroPython Kaynak Kodu (.py)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/hexadecimal-sayac.py",
+              "filename": "hexadecimal-sayac.py"
+            },
+            {
+              "label": "Fritzing Devre Dosyası (.fzz)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/hexadecimal-sayac.fzz",
+              "filename": "hexadecimal-sayac.fzz"
+            }
+          ],
+          "topics": [
+            "Raspberry Pi Pico",
+            "MicroPython",
+            "Thonny IDE",
+            "Ortak anot 7 segment",
+            "GPIO",
+            "Hexadecimal sayı sistemi",
+            "Buton debounce",
+            "Fritzing"
+          ],
+          "sections": [
+            {
+              "heading": "Uygulamanın Amacı",
+              "text": "Bir butonla 00 değerinden 1F değerine kadar artırmak, diğer butonla 1F değerinden 00 değerine kadar azaltmak. Her basışta yalnızca bir değişiklik yapılması hedeflenir."
+            },
+            {
+              "heading": "Çalışma Prensibi",
+              "text": "Sayaç 0 ile 31 arasında sınırlandırılır. Değerin üst ve alt hexadecimal basamakları, 16’ya bölme ve kalan alma işlemleriyle ayrılır. Ortak anot gösterge için segmentler aktif düşük mantıkla sürülür."
+            },
+            {
+              "heading": "Donanım ve Yazılım",
+              "text": "Sol gösterge GP0–GP6, sağ gösterge GP7–GP13, artırma butonu GP14 ve azaltma butonu GP15 üzerinden kontrol edilir. Dahili pull-up kullanılır. Program Thonny IDE ile MicroPython dilinde hazırlanmıştır."
+            },
+            {
+              "heading": "Buton Kontrolü (Debounce)",
+              "text": "Buton durumunun 30 ms boyunca kararlı kalması kontrol edilir. Yalnızca basma geçişinde sayım yapılır; basılı tutma tekrar sayım oluşturmaz. Döngüde 5 ms bekleme uygulanır."
+            }
+          ]
         }
       ]
     }
