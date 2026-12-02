@@ -78,47 +78,29 @@
   "school_projects": [
     {
       "id": "gomulu-sistemler-odevleri",
-      "title": "Gömülü Sistemler Ödevleri",
+      "title": "Gömülü Sistem Projeleri",
       "category": "Gömülü Sistemler",
       "symbol": "🧩",
-      "short_description": "Gömülü sistemler dersi kapsamında hazırlanan uygulamalar, devre şemaları, kaynak kodları ve kısa teknik açıklamaların tek bir bölüm altında toplandığı ödev arşivi.",
-      "description": "Bu bölüm, gömülü sistemler dersi için geliştirilen ödevleri tek bir başlık altında toplamak amacıyla hazırlandı. Amaç; Raspberry Pi Pico tabanlı uygulamaların devre fotoğraflarını, Fritzing şemalarını, kaynak kodlarını ve kısa çalışma açıklamalarını düzenli biçimde sunmak ve dersi alan diğer öğrencilerin de bu çalışmalardan yararlanabilmesini sağlamaktır.",
+      "short_description": "Gömülü sistemler dersi kapsamında geliştirilen uygulamalar, devre şemaları ve kaynak kodları. İncelemek istediğin projeyi seçebilirsin.",
+      "description": "Raspberry Pi Pico tabanlı gömülü sistem uygulamalarının devre fotoğraflarını, Fritzing şemalarını ve kaynak kodlarını bir araya getiren proje arşivi.",
       "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-circuit.jpg",
-      "image_heading": "Ödevler Bölümünden Örnek Görsel",
-      "image_alt": "Breadboard üzerinde kurulu Raspberry Pi Pico tabanlı RGB LED uygulaması",
-      "image_caption": "Gömülü Sistemler Ödevleri bölümünde yer alan uygulamalardan biri olan RGB LED çalışması.",
-      "topics": [
-        "Raspberry Pi Pico",
-        "MicroPython",
-        "Fritzing",
-        "Breadboard uygulamaları",
-        "ADC",
-        "PWM",
-        "Dijital girişler",
-        "7 segment display"
-      ],
-      "sections": [
-        {
-          "heading": "Bölümün Amacı",
-          "text": "Ders kapsamında geliştirilen uygulamaları dağınık biçimde paylaşmak yerine tek bir proje sayfasında toplamak, ödevleri düzenli göstermek ve isteyen arkadaşların kaynaklara daha kolay ulaşabilmesini sağlamaktır."
-        },
-        {
-          "heading": "İçerik Yapısı",
-          "text": "Her ödev için kısa amaç açıklaması, varsa gerçek devre fotoğrafı, Fritzing devre şeması ve indirilebilir proje dosyaları ayrı başlıklar altında sunulmaktadır."
-        }
-      ],
       "subprojects": [
         {
-          "title": "Ödev 1 — Potansiyometre Kontrollü RGB LED",
-          "short_description": "Potansiyometre konumuna göre RGB LED üzerinde kırmızı, yeşil ve mavi renkler arasında yumuşak geçiş oluşturan Raspberry Pi Pico uygulaması.",
+          "id": "raspberry-pi-pico-rgb-led",
+          "title": "Potansiyometre Kontrollü RGB LED | Raspberry Pi Pico",
+          "category": "Gömülü Sistemler",
+          "symbol": "💡",
+          "short_description": "Raspberry Pi Pico, ADC ve PWM kullanarak potansiyometre konumuna göre kırmızı, yeşil ve mavi arasında geçiş yapan RGB LED uygulaması.",
+          "description": "Raspberry Pi Pico kullanılarak geliştirilen bu projede, potansiyometre aracılığıyla RGB LED'in renk kontrolü gerçekleştirilmektedir. Potansiyometreden alınan analog sinyal, mikrodenetleyicinin ADC birimi tarafından okunarak dijital verilere dönüştürülür. Elde edilen değerlere göre PWM sinyalleri kullanılarak RGB LED'in renk kanalları kontrol edilir. Potansiyometrenin konumuna bağlı olarak kırmızı, yeşil ve mavi renkler arasında yumuşak geçişler sağlanır. Proje, MicroPython programlama dili kullanılarak geliştirilmiş olup analog veri okuma ve PWM tabanlı LED kontrolünün temel prensiplerini göstermektedir.",
           "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-circuit.jpg",
           "image_heading": "Gerçek Devre Fotoğrafı",
+          "image_alt": "Raspberry Pi Pico, potansiyometre ve RGB LED breadboard uygulaması",
           "image_caption": "Breadboard üzerinde kurulan Raspberry Pi Pico ve RGB LED devresi.",
           "gallery": [
             {
               "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-fritzing.png",
               "heading": "Fritzing Devre Şeması",
-              "caption": "Raspberry Pi Pico ile potansiyometre ve RGB LED bağlantıları."
+              "caption": "Raspberry Pi Pico ile potansiyometre ve ortak anot RGB LED bağlantıları."
             }
           ],
           "downloads": [
@@ -133,28 +115,43 @@
               "filename": "rgb-led-fritzing.fzz"
             }
           ],
+          "topics": [
+            "Raspberry Pi Pico",
+            "MicroPython",
+            "ADC (GP26)",
+            "PWM (GP16, GP17, GP18)",
+            "Ortak anot RGB LED",
+            "Potansiyometre",
+            "Thonny IDE",
+            "Fritzing"
+          ],
           "sections": [
             {
-              "heading": "Amaç",
-              "text": "ADC ile analog veri okuma ve PWM ile LED renk kontrolünü uygulamalı olarak göstermek."
+              "heading": "Çalışma Prensibi",
+              "text": "Potansiyometre GP26 üzerindeki ADC girişinden 16 bit değer olarak okunur. Değer 0–2 aralığına ölçeklenir; ilk yarıda kırmızıdan yeşile, ikinci yarıda yeşilden maviye geçiş hesaplanır. PWM görev döngüleri ortak anot bağlantısı için terslenir."
             },
             {
-              "heading": "Çalışma Mantığı",
-              "text": "Potansiyometreden okunan değer mikrodenetleyici üzerinde işlenir ve RGB LED kanallarına gönderilen PWM oranları değiştirilerek renk geçişi oluşturulur."
+              "heading": "Donanım ve Yazılım",
+              "text": "Raspberry Pi Pico, ortak anot RGB LED, potansiyometre, breadboard ve bağlantı kabloları kullanılmıştır. Program Thonny IDE üzerinden MicroPython ile geliştirilmiştir. PWM frekansı 1 kHz, döngü bekleme süresi 20 ms olarak ayarlanmıştır."
             }
           ]
         },
         {
-          "title": "Ödev 2 — 7 Segment ile Hexadecimal Sayaç",
-          "short_description": "İki buton ile 00 ile 1F arasında ileri ve geri sayım yapan, Raspberry Pi Pico tabanlı iki haneli 7 segment display uygulaması.",
+          "id": "hexadecimal-sayac",
+          "title": "7 Segment Display ile İleri-Geri Hexadecimal Sayaç",
+          "category": "Gömülü Sistemler",
+          "symbol": "🔢",
+          "short_description": "İki buton ile 00–1F arasında ileri ve geri sayım yapan Raspberry Pi Pico uygulaması.",
+          "description": "EEE 313 Gömülü Sistemlere Giriş dersi kapsamında geliştirilen uygulamanın amacı, ortak anot 7 segment göstergede hexadecimal sayıların iki buton ile kontrol edilmesidir. Her basış sayacı yalnızca bir kez artırır veya azaltır; butona basılı tutulduğunda sayım tekrarlanmaz.",
           "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/hexadecimal-sayac-devre.jpg",
           "image_heading": "Gerçek Devre Fotoğrafı",
-          "image_caption": "Breadboard üzerinde kurulan Raspberry Pi Pico ve 7 segment display sayacı.",
+          "image_alt": "Raspberry Pi Pico ve iki basamaklı 7 segment sayaç devresi",
+          "image_caption": "Breadboard üzerinde kurulan 7 segment sayaç devresi.",
           "gallery": [
             {
               "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/hexadecimal-sayac-fritzing.png",
               "heading": "Fritzing Devre Şeması",
-              "caption": "İki buton ve iki haneli 7 segment display bağlantı düzeni."
+              "caption": "Raspberry Pi Pico, ortak anot 7 segment gösterge ve iki butonun bağlantıları."
             }
           ],
           "downloads": [
@@ -169,32 +166,34 @@
               "filename": "hexadecimal-sayac.fzz"
             }
           ],
+          "topics": [
+            "Raspberry Pi Pico",
+            "MicroPython",
+            "Thonny IDE",
+            "Ortak anot 7 segment",
+            "GPIO",
+            "Hexadecimal sayı sistemi",
+            "Buton debounce",
+            "Fritzing"
+          ],
           "sections": [
             {
-              "heading": "Amaç",
-              "text": "İki buton yardımıyla hexadecimal sayı sisteminde ileri ve geri sayım yapan bir uygulama geliştirmek ve sayacı 00 ile 1F aralığında göstermek."
+              "heading": "Uygulamanın Amacı",
+              "text": "Bir butonla 00 değerinden 1F değerine kadar artırmak, diğer butonla 1F değerinden 00 değerine kadar azaltmak. Her basışta yalnızca bir değişiklik yapılması hedeflenir."
             },
             {
-              "heading": "Çalışma Mantığı",
-              "text": "Bir buton sayacı artırır, diğer buton azaltır. Yazılımda debounce uygulanarak tek basışta yalnızca bir artış veya azalış gerçekleşmesi sağlanır."
+              "heading": "Çalışma Prensibi",
+              "text": "Sayaç 0 ile 31 arasında sınırlandırılır. Değerin üst ve alt hexadecimal basamakları, 16’ya bölme ve kalan alma işlemleriyle ayrılır. Ortak anot gösterge için segmentler aktif düşük mantıkla sürülür."
+            },
+            {
+              "heading": "Donanım ve Yazılım",
+              "text": "Sol gösterge GP0–GP6, sağ gösterge GP7–GP13, artırma butonu GP14 ve azaltma butonu GP15 üzerinden kontrol edilir. Dahili pull-up kullanılır. Program Thonny IDE ile MicroPython dilinde hazırlanmıştır."
+            },
+            {
+              "heading": "Buton Kontrolü (Debounce)",
+              "text": "Buton durumunun 30 ms boyunca kararlı kalması kontrol edilir. Yalnızca basma geçişinde sayım yapılır; basılı tutma tekrar sayım oluşturmaz. Döngüde 5 ms bekleme uygulanır."
             }
           ]
-        },
-        {
-          "title": "Ödev 3 — Yakında eklenecek",
-          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
-        },
-        {
-          "title": "Ödev 4 — Yakında eklenecek",
-          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
-        },
-        {
-          "title": "Ödev 5 — Yakında eklenecek",
-          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
-        },
-        {
-          "title": "Ödev 6 — Yakında eklenecek",
-          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
         }
       ]
     },
