@@ -77,102 +77,48 @@
   ],
   "school_projects": [
     {
-      "id": "opamp-vu-metre",
-      "title": "10 Katmanlı Op-Amp Tabanlı VU Metre",
-      "category": "Analog Elektronik",
-      "symbol": "🎚️",
-      "short_description": "Ses sinyalinin seviyesini on kademeli görsel bir göstergeyle ifade etmeyi amaçlayan, işlemsel yükselteç (op-amp) temelli analog elektronik projesi.",
-      "description": "VU metre, ses sinyalinin seviyesini görsel olarak takip etmeye yarayan bir ölçüm/gösterge sistemidir. Bu çalışma, op-amp tabanlı analog devre yaklaşımıyla ses sinyalinin genliğini farklı eşik seviyelerinde değerlendirerek 10 kademeli bir gösterge oluşturma fikrine odaklanır.",
-      "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/vu-metre-devre-semasi.png",
-      "topics": [
-        "İşlemsel yükselteçler",
-        "Analog karşılaştırma",
-        "Eşik gerilimleri",
-        "Ses seviyesi gösterimi",
-        "Devre tasarımı"
-      ],
-      "sections": [
-        {
-          "heading": "Ne İşe Yarar?",
-          "text": "Bir ses sinyalinin anlık düzeyi arttıkça veya azaldıkça bunu görsel kademeler üzerinden anlaşılır hâle getirir. Ses sistemlerinde sinyal seviyesi takibini örnekleyen bir uygulamadır."
-        },
-        {
-          "heading": "Çalışma Prensibi",
-          "text": "Op-amp tabanlı karşılaştırma kademeleri, girişteki sinyal seviyesini belirlenen referanslarla karşılaştırmak için kullanılabilir. Sinyal farklı eşikleri geçtiğinde karşılık gelen gösterge kademeleri etkinleşir."
-        },
-        {
-          "heading": "Mühendislik Açısından",
-          "text": "Analog devreler, sinyal koşullandırma, referans seviyesi oluşturma ve karşılaştırıcı mantığı gibi elektrik-elektronik konularını bir araya getirir."
-        },
-        {
-          "heading": "Değerlendirme Kriterleri",
-          "text": "Kademelerin tutarlılığı, referans eşiklerinin seçimi ve farklı giriş seviyelerinde göstergenin anlaşılır tepki vermesi bu tür devrelerin değerlendirilmesinde önem taşır."
-        }
-      ]
-    },
-    {
-      "id": "1-ghz-horn-anten",
-      "title": "1 GHz Horn Anten",
-      "category": "RF ve Anten",
-      "symbol": "📡",
-      "short_description": "1 GHz çalışma frekansı hedefiyle ele alınan, elektromanyetik dalgaların belirli bir yönde yayılması ve alınması prensiplerini inceleyen horn anten projesi.",
-      "description": "Horn (boynuz) anten, açılan bir iletim yapısı sayesinde elektromanyetik dalgaların uzaya yönlü biçimde aktarılmasında veya alınmasında kullanılan bir anten türüdür. Bu proje, 1 GHz frekansında anten tasarımının temel ilkelerine ve yönlü ışıma davranışına odaklanır.",
-      "topics": [
-        "1 GHz RF",
-        "Elektromanyetik alanlar",
-        "Anten tasarımı",
-        "Yönlülük",
-        "Işıma diyagramı",
-        "Empedans uyumu"
-      ],
-      "sections": [
-        {
-          "heading": "Ne İşe Yarar?",
-          "text": "Horn antenler, elektromanyetik enerjinin belirli bir doğrultuda daha etkin yayılmasının veya o doğrultudan alınmasının istendiği RF ve mikrodalga uygulamalarında kullanılır."
-        },
-        {
-          "heading": "Çalışma Prensibi",
-          "text": "Giderek genişleyen anten açıklığı, kılavuzlanan elektromanyetik enerjinin serbest uzaya geçişini destekler. Açıklık geometrisi ışıma karakteristiği ve yönlülük üzerinde etkilidir."
-        },
-        {
-          "heading": "Mühendislik Açısından",
-          "text": "Dalga yayılımı, çalışma frekansı, açıklık geometrisi, empedans uyumu, kazanç ve ışıma deseni gibi temel anten ve elektromanyetik tasarım kavramlarını kapsar."
-        },
-        {
-          "heading": "Değerlendirme Kriterleri",
-          "text": "S11, VSWR, kazanç, yönlülük ve ışıma diyagramı, anten tasarımının değerlendirilmesinde kullanılabilecek temel RF performans parametreleridir."
-        }
-      ],
-      "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/cift-kanatcikli-anten-tasarimi.png",
-      "image_heading": "Çift Kanatçıklı Anten Tasarımı",
-      "image_alt": "1 GHz horn antenin çift kanatçıklı tasarımının 3B model görünümü",
-      "image_caption": "1 GHz horn anten projesinin çift kanatçıklı anten tasarımı. Büyük görüntülemek için görsele tıkla."
-    },
-    {
       "id": "gomulu-sistemler-odevleri",
       "title": "Gömülü Sistemler Ödevleri",
       "category": "Gömülü Sistemler",
-      "symbol": "🔌",
+      "symbol": "🧩",
+      "short_description": "Gömülü sistemler dersi kapsamında hazırlanan uygulamalar, devre şemaları, kaynak kodları ve kısa teknik açıklamaların tek bir bölüm altında toplandığı ödev arşivi.",
+      "description": "Bu bölüm, gömülü sistemler dersi için geliştirilen ödevleri tek bir başlık altında toplamak amacıyla hazırlandı. Amaç; Raspberry Pi Pico tabanlı uygulamaların devre fotoğraflarını, Fritzing şemalarını, kaynak kodlarını ve kısa çalışma açıklamalarını düzenli biçimde sunmak ve dersi alan diğer öğrencilerin de bu çalışmalardan yararlanabilmesini sağlamaktır.",
       "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-circuit.jpg",
-      "short_description": "Gömülü sistemler dersi kapsamında hazırlanan uygulamalar, gerçek devre fotoğrafları, Fritzing şemaları ve MicroPython kaynak kodları.",
-      "description": "EEE 313 Gömülü Sistemlere Giriş dersi kapsamında hazırlanan uygulamaları inceleyebilir, devre şemalarını ve kaynak kodlarını eğitim amacıyla kullanabilirsin.",
-      "assignments": [
+      "image_heading": "Ödevler Bölümünden Örnek Görsel",
+      "image_alt": "Breadboard üzerinde kurulu Raspberry Pi Pico tabanlı RGB LED uygulaması",
+      "image_caption": "Gömülü Sistemler Ödevleri bölümünde yer alan uygulamalardan biri olan RGB LED çalışması.",
+      "topics": [
+        "Raspberry Pi Pico",
+        "MicroPython",
+        "Fritzing",
+        "Breadboard uygulamaları",
+        "ADC",
+        "PWM",
+        "Dijital girişler",
+        "7 segment display"
+      ],
+      "sections": [
         {
-          "id": "raspberry-pi-pico-rgb-led",
-          "title": "Potansiyometre Kontrollü RGB LED | Raspberry Pi Pico",
-          "category": "Gömülü Sistemler",
-          "symbol": "💡",
-          "short_description": "Raspberry Pi Pico, ADC ve PWM kullanarak potansiyometre konumuna göre kırmızı, yeşil ve mavi arasında geçiş yapan RGB LED uygulaması.",
-          "description": "Raspberry Pi Pico kullanılarak geliştirilen bu projede, potansiyometre aracılığıyla RGB LED'in renk kontrolü gerçekleştirilmektedir. Potansiyometreden alınan analog sinyal, mikrodenetleyicinin ADC birimi tarafından okunarak dijital verilere dönüştürülür. Elde edilen değerlere göre PWM sinyalleri kullanılarak RGB LED'in renk kanalları kontrol edilir. Potansiyometrenin konumuna bağlı olarak kırmızı, yeşil ve mavi renkler arasında yumuşak geçişler sağlanır. Proje, MicroPython programlama dili kullanılarak geliştirilmiş olup analog veri okuma ve PWM tabanlı LED kontrolünün temel prensiplerini göstermektedir.",
+          "heading": "Bölümün Amacı",
+          "text": "Ders kapsamında geliştirilen uygulamaları dağınık biçimde paylaşmak yerine tek bir proje sayfasında toplamak, ödevleri düzenli göstermek ve isteyen arkadaşların kaynaklara daha kolay ulaşabilmesini sağlamaktır."
+        },
+        {
+          "heading": "İçerik Yapısı",
+          "text": "Her ödev için kısa amaç açıklaması, varsa gerçek devre fotoğrafı, Fritzing devre şeması ve indirilebilir proje dosyaları ayrı başlıklar altında sunulmaktadır."
+        }
+      ],
+      "subprojects": [
+        {
+          "title": "Ödev 1 — Potansiyometre Kontrollü RGB LED",
+          "short_description": "Potansiyometre konumuna göre RGB LED üzerinde kırmızı, yeşil ve mavi renkler arasında yumuşak geçiş oluşturan Raspberry Pi Pico uygulaması.",
           "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-circuit.jpg",
           "image_heading": "Gerçek Devre Fotoğrafı",
-          "image_alt": "Raspberry Pi Pico, potansiyometre ve RGB LED breadboard uygulaması",
           "image_caption": "Breadboard üzerinde kurulan Raspberry Pi Pico ve RGB LED devresi.",
           "gallery": [
             {
               "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/rgb-led-fritzing.png",
               "heading": "Fritzing Devre Şeması",
-              "caption": "Raspberry Pi Pico ile potansiyometre ve ortak anot RGB LED bağlantıları."
+              "caption": "Raspberry Pi Pico ile potansiyometre ve RGB LED bağlantıları."
             }
           ],
           "downloads": [
@@ -187,43 +133,28 @@
               "filename": "rgb-led-fritzing.fzz"
             }
           ],
-          "topics": [
-            "Raspberry Pi Pico",
-            "MicroPython",
-            "ADC (GP26)",
-            "PWM (GP16, GP17, GP18)",
-            "Ortak anot RGB LED",
-            "Potansiyometre",
-            "Thonny IDE",
-            "Fritzing"
-          ],
           "sections": [
             {
-              "heading": "Çalışma Prensibi",
-              "text": "Potansiyometre GP26 üzerindeki ADC girişinden 16 bit değer olarak okunur. Değer 0–2 aralığına ölçeklenir; ilk yarıda kırmızıdan yeşile, ikinci yarıda yeşilden maviye geçiş hesaplanır. PWM görev döngüleri ortak anot bağlantısı için terslenir."
+              "heading": "Amaç",
+              "text": "ADC ile analog veri okuma ve PWM ile LED renk kontrolünü uygulamalı olarak göstermek."
             },
             {
-              "heading": "Donanım ve Yazılım",
-              "text": "Raspberry Pi Pico, ortak anot RGB LED, potansiyometre, breadboard ve bağlantı kabloları kullanılmıştır. Program Thonny IDE üzerinden MicroPython ile geliştirilmiştir. PWM frekansı 1 kHz, döngü bekleme süresi 20 ms olarak ayarlanmıştır."
+              "heading": "Çalışma Mantığı",
+              "text": "Potansiyometreden okunan değer mikrodenetleyici üzerinde işlenir ve RGB LED kanallarına gönderilen PWM oranları değiştirilerek renk geçişi oluşturulur."
             }
           ]
         },
         {
-          "id": "hexadecimal-sayac",
-          "title": "7 Segment Display ile İleri-Geri Hexadecimal Sayaç",
-          "category": "Gömülü Sistemler",
-          "symbol": "🔢",
-          "short_description": "İki buton ile 00–1F arasında ileri ve geri sayım yapan Raspberry Pi Pico uygulaması.",
-          "description": "EEE 313 Gömülü Sistemlere Giriş dersi kapsamında geliştirilen uygulamanın amacı, ortak anot 7 segment göstergede hexadecimal sayıların iki buton ile kontrol edilmesidir. Her basış sayacı yalnızca bir kez artırır veya azaltır; butona basılı tutulduğunda sayım tekrarlanmaz.",
+          "title": "Ödev 2 — 7 Segment ile Hexadecimal Sayaç",
+          "short_description": "İki buton ile 00 ile 1F arasında ileri ve geri sayım yapan, Raspberry Pi Pico tabanlı iki haneli 7 segment display uygulaması.",
           "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/hexadecimal-sayac-devre.jpg",
           "image_heading": "Gerçek Devre Fotoğrafı",
-          "image_alt": "Raspberry Pi Pico ve iki basamaklı 7 segment sayaç devresi",
-          "image_caption": "Breadboard üzerinde kurulan 7 segment sayaç devresi.",
+          "image_caption": "Breadboard üzerinde kurulan Raspberry Pi Pico ve 7 segment display sayacı.",
           "gallery": [
             {
               "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/hexadecimal-sayac-fritzing.png",
               "heading": "Fritzing Devre Şeması",
-              "caption": "Raspberry Pi Pico, ortak anot 7 segment gösterge ve iki butonun bağlantıları."
+              "caption": "İki buton ve iki haneli 7 segment display bağlantı düzeni."
             }
           ],
           "downloads": [
@@ -238,36 +169,226 @@
               "filename": "hexadecimal-sayac.fzz"
             }
           ],
-          "topics": [
-            "Raspberry Pi Pico",
-            "MicroPython",
-            "Thonny IDE",
-            "Ortak anot 7 segment",
-            "GPIO",
-            "Hexadecimal sayı sistemi",
-            "Buton debounce",
-            "Fritzing"
-          ],
           "sections": [
             {
-              "heading": "Uygulamanın Amacı",
-              "text": "Bir butonla 00 değerinden 1F değerine kadar artırmak, diğer butonla 1F değerinden 00 değerine kadar azaltmak. Her basışta yalnızca bir değişiklik yapılması hedeflenir."
+              "heading": "Amaç",
+              "text": "İki buton yardımıyla hexadecimal sayı sisteminde ileri ve geri sayım yapan bir uygulama geliştirmek ve sayacı 00 ile 1F aralığında göstermek."
             },
             {
-              "heading": "Çalışma Prensibi",
-              "text": "Sayaç 0 ile 31 arasında sınırlandırılır. Değerin üst ve alt hexadecimal basamakları, 16’ya bölme ve kalan alma işlemleriyle ayrılır. Ortak anot gösterge için segmentler aktif düşük mantıkla sürülür."
-            },
-            {
-              "heading": "Donanım ve Yazılım",
-              "text": "Sol gösterge GP0–GP6, sağ gösterge GP7–GP13, artırma butonu GP14 ve azaltma butonu GP15 üzerinden kontrol edilir. Dahili pull-up kullanılır. Program Thonny IDE ile MicroPython dilinde hazırlanmıştır."
-            },
-            {
-              "heading": "Buton Kontrolü (Debounce)",
-              "text": "Buton durumunun 30 ms boyunca kararlı kalması kontrol edilir. Yalnızca basma geçişinde sayım yapılır; basılı tutma tekrar sayım oluşturmaz. Döngüde 5 ms bekleme uygulanır."
+              "heading": "Çalışma Mantığı",
+              "text": "Bir buton sayacı artırır, diğer buton azaltır. Yazılımda debounce uygulanarak tek basışta yalnızca bir artış veya azalış gerçekleşmesi sağlanır."
             }
           ]
+        },
+        {
+          "title": "Ödev 3 — Yakında eklenecek",
+          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
+        },
+        {
+          "title": "Ödev 4 — Yakında eklenecek",
+          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
+        },
+        {
+          "title": "Ödev 5 — Yakında eklenecek",
+          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
+        },
+        {
+          "title": "Ödev 6 — Yakında eklenecek",
+          "short_description": "Yeni ödev eklendiğinde bu bölüm güncellenecek."
         }
       ]
+    },
+    {
+      "id": "opamp-vu-metre",
+      "title": "10 Katmanlı Op-Amp Tabanlı VU Metre",
+      "category": "Analog Elektronik",
+      "symbol": "🎚️",
+      "short_description": "Ses sinyalinin seviyesini on kademeli görsel bir göstergeyle ifade etmeyi amaçlayan, işlemsel yükselteç temelli analog elektronik projesi.",
+      "description": "VU metre, ses sinyalinin seviyesini görsel olarak takip etmeye yarayan bir ölçüm/gösterge sistemidir. Bu çalışma, op-amp tabanlı analog devre yaklaşımıyla ses sinyalinin genliğini farklı eşik seviyelerinde değerlendirerek 10 kademeli bir gösterge oluşturma fikrine odaklanır.",
+      "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/vu-metre-devre-semasi.png",
+      "topics": [
+        "İşlemsel yükselteçler",
+        "Analog karşılaştırma",
+        "Eşik gerilimleri",
+        "Ses seviyesi gösterimi",
+        "Devre tasarımı"
+      ],
+      "sections": [
+        {
+          "heading": "Ne İşe Yarar?",
+          "text": "Bir ses sinyalinin anlık düzeyi arttıkça veya azaldıkça bunu görsel kademeler üzerinden anlaşılır hâle getirir."
+        },
+        {
+          "heading": "Çalışma Prensibi",
+          "text": "Op-amp tabanlı karşılaştırma kademeleri, girişteki sinyal seviyesini belirlenen referanslarla karşılaştırır ve ilgili kademeyi etkinleştirir."
+        },
+        {
+          "heading": "Mühendislik Açısından",
+          "text": "Analog devreler, sinyal koşullandırma, referans seviyesi oluşturma ve karşılaştırıcı mantığı gibi konuları bir araya getirir."
+        },
+        {
+          "heading": "Değerlendirme Kriterleri",
+          "text": "Kademelerin tutarlılığı, referans eşiklerinin seçimi ve farklı giriş seviyelerinde göstergenin anlaşılır tepki vermesi önemlidir."
+        }
+      ]
+    },
+    {
+      "id": "1-ghz-horn-anten",
+      "title": "1 GHz Horn Radar Anteni",
+      "category": "RF ve Anten",
+      "symbol": "📡",
+      "short_description": "1 GHz merkez frekansı hedefiyle geliştirilen, çift ridge yapılı horn anten tasarımı. Yeni geometri, simülasyon sonuçları ve ilk prototip yaklaşımı birlikte sunulmaktadır.",
+      "description": "Bu çalışma, yaklaşık 1 GHz civarında çalışacak bir çift ridge horn antenin CST ortamında geliştirilmesine odaklanır. Tasarım sürecinde horn geometrisi, ridge yapısı, besleme yaklaşımı ve geri dönüş kaybı davranışı değerlendirilmiştir. Proje, yalnızca bir geometri denemesi olmaktan ziyade ölçü, besleme ve performans ilişkisini anlamaya dönük bir mühendislik geliştirme süreci olarak ele alınmıştır.",
+      "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/horn-anten-yeni-tasarim.webp",
+      "image_heading": "Yeni Ana Tasarım",
+      "image_alt": "1 GHz horn radar anteninin güncel 3B tasarımı",
+      "image_caption": "Projede kullanılan güncel horn anten tasarımının 3B görünümü.",
+      "specs": [
+        {
+          "label": "Hedef Çalışma Aralığı",
+          "value": "0.8 – 1.2 GHz"
+        },
+        {
+          "label": "Referans Alınan Yapı",
+          "value": "Double Ridged Horn Antenna yaklaşımı"
+        },
+        {
+          "label": "Besleme Yaklaşımı",
+          "value": "N-Type konnektör ve ridge besleme yapısı"
+        },
+        {
+          "label": "Simülasyon Ortamı",
+          "value": "CST Studio Suite"
+        },
+        {
+          "label": "Empedans Hedefi",
+          "value": "50 Ω"
+        },
+        {
+          "label": "Kullanım Odağı",
+          "value": "Yönlü RF / radar benzeri deneysel çalışma"
+        }
+      ],
+      "topics": [
+        "1 GHz RF",
+        "Double-ridged horn",
+        "CST Studio",
+        "S11",
+        "Empedans uyumu",
+        "Yönlülük",
+        "Radyasyon davranışı"
+      ],
+      "sections": [
+        {
+          "heading": "Genel Bakış",
+          "text": "Tasarım yaklaşımı, ticari double-ridged horn antenlerin geniş bantlı davranışından ilham alınarak 1 GHz civarına uygun bir öğrenci projesi geliştirmek üzerine kurulmuştur."
+        },
+        {
+          "heading": "Uygulama Amacı",
+          "text": "Horn antenler yönlü yayılım ve alım gerektiren RF uygulamalarında kullanılır. Bu proje, radar benzeri bir düzenekte yönlü yapı elde etmek ve 1 GHz bölgesinde kabul edilebilir uyum performansı incelemek amacıyla geliştirilmiştir."
+        },
+        {
+          "heading": "Teknik Yaklaşım",
+          "text": "Geometri, ridge yapısı ve besleme bölgesi birlikte değerlendirilerek S11 davranışı iyileştirilmeye çalışılmıştır. Tasarım sürecinde farklı gövde ve besleme düzenleri karşılaştırılmıştır."
+        },
+        {
+          "heading": "Performans Sonuçları",
+          "text": "Detay bölümünde yer alan grafik mevcut tasarımın S11 sonucunu göstermektedir. En derin dip yaklaşık 0.68 GHz civarında görülmekte, 0.9 GHz çevresinde ikinci bir iyileşme oluşmaktadır. Bu nedenle grafik verimlilikten çok geri dönüş kaybı / eşleşme performansını temsil etmektedir."
+        }
+      ],
+      "gallery": [
+        {
+          "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/horn-anten-s11-sonucu.png",
+          "heading": "S11 / Return Loss Sonucu",
+          "caption": "Güncel tasarım için elde edilen S-Parameters [Magnitude] grafiği."
+        },
+        {
+          "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/cift-kanatcikli-anten-tasarimi.png",
+          "heading": "İlk Prototip Tasarımı",
+          "caption": "Projede daha önce kullanılan ilk prototip / önceki tasarım yaklaşımı."
+        }
+      ],
+      "downloads": [
+        {
+          "label": "CST Proje Dosyası (.cst)",
+          "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/hornradar_v41.cst",
+          "filename": "hornradar_v41.cst"
+        }
+      ],
+      "links": [
+        {
+          "label": "Referans Ürün Sayfası (DRHA2G)",
+          "url": "https://theemcshop.com/emc-test-equipment/double-ridged-horn-antennas/drha2g-double-ridged-horn-antenna/"
+        }
+      ]
+    },
+    {
+      "id": "cagri-watch",
+      "title": "Çağrı Watch",
+      "category": "Kişisel Proje",
+      "symbol": "⌚",
+      "short_description": "Hediye amacıyla geliştirilen, dokunmatik ekranlı ve Bluetooth destekli akıllı saat denemesi. Saat, tarih, adım sayar ve temel yardımcı araçlar tek arayüzde birleştirilmiştir.",
+      "description": "Çağrı Watch, hediye amaçlı geliştirilen kişisel bir akıllı saat çalışmasıdır. Projede amaç; şık ve kullanışlı bir saat arayüzü oluşturarak temel günlük özellikleri taşınabilir bir cihaz üzerinde bir araya getirmektir. Detaylı donanım şemaları veya düşük seviye uygulama ayrıntılarından ziyade, proje genel yaklaşımı ve sunduğu özellikler öne çıkarılmıştır.",
+      "specs": [
+        {
+          "label": "Platform",
+          "value": "ESP32-S3 tabanlı dokunmatik geliştirme kartı"
+        },
+        {
+          "label": "Bağlantı",
+          "value": "Bluetooth Low Energy (BLE)"
+        },
+        {
+          "label": "Amaç",
+          "value": "Hediye amaçlı kişisel akıllı saat projesi"
+        },
+        {
+          "label": "Arayüz",
+          "value": "Dokunmatik ekran ve çok sayfalı menü"
+        },
+        {
+          "label": "Telefon Tarafı",
+          "value": "iPhone ile saat / hava durumu eşitleme"
+        },
+        {
+          "label": "Durum",
+          "value": "Fonksiyonel prototip"
+        }
+      ],
+      "topics": [
+        "Dijital saat",
+        "Tarih",
+        "Batarya göstergesi",
+        "Adım sayar",
+        "Bluetooth eşitleme",
+        "Hava durumu",
+        "Çoklu alarm",
+        "Notlar",
+        "Hesap makinesi",
+        "Stopwatch"
+      ],
+      "sections": [
+        {
+          "heading": "Projenin Amacı",
+          "text": "Bu çalışma, hediye amacıyla hazırlanan kişisel bir akıllı saat prototipidir. Günlük kullanımda işe yarayacak temel özellikleri basit ve hoş bir arayüz altında toplamak hedeflenmiştir."
+        },
+        {
+          "heading": "Öne Çıkan Özellikler",
+          "text": "Saat ve tarih gösterimi, batarya yüzdesi, adım sayar, hava durumu, çoklu alarm, notlar, hesap makinesi, mini oyun, kronometre ve ayarlar menüsü gibi işlevler projede yer almaktadır."
+        },
+        {
+          "heading": "Bağlantı Yapısı",
+          "text": "Projede Wi-Fi yerine Bluetooth kullanılmıştır. iPhone üzerinden gerçek saat bilgisi ve hava durumu verisi BLE ile saate eşitlenebilmektedir."
+        }
+      ],
+      "links": [
+        {
+          "label": "Bluetooth / iPhone Eşitleme Sayfası",
+          "url": "https://sparkly-croquembouche-b7ec35.netlify.app/"
+        }
+      ],
+      "url": "https://sparkly-croquembouche-b7ec35.netlify.app/",
+      "button": "Bluetooth Eşitleme Sayfasını Aç"
     }
   ]
 }
