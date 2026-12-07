@@ -194,6 +194,56 @@
               "text": "Buton durumunun 30 ms boyunca kararlı kalması kontrol edilir. Yalnızca basma geçişinde sayım yapılır; basılı tutma tekrar sayım oluşturmaz. Döngüde 5 ms bekleme uygulanır."
             }
           ]
+        },
+        {
+          "id": "ders-mola-gostergesi",
+          "title": "LCD ile Ders ve Mola Göstergesi",
+          "category": "Gömülü Sistemler",
+          "symbol": "📚",
+          "short_description": "Raspberry Pi Pico ile iki butondan ders veya mola modu seçilir. LCD ve LED’ler seçilen modu gösterir.",
+          "description": "Melih Çağrı Dayı ve Roda Avşar tarafından EEE 313 dersi için geliştirilen bu uygulamada, 16×2 LCD’nin ilk satırında ekip üyelerinin adları, ikinci satırında ise seçilen modun mesajı yer alır.",
+          "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/ders-mola-devre.jpg",
+          "image_heading": "Gerçek Devre Fotoğrafı",
+          "image_alt": "Breadboard üzerindeki Pico ve LCD; ekranda Melih, Roda ve TAKE A BREAK yazıyor.",
+          "image_caption": "Mola modunda LCD’nin ikinci satırında “TAKE A BREAK” mesajı görülüyor.",
+          "gallery": [
+            {
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/ders-mola-fritzing.png",
+              "heading": "Fritzing Devre Şeması",
+              "caption": "Raspberry Pi Pico, LCD, butonlar ve LED’lerin bağlantıları."
+            }
+          ],
+          "downloads": [
+            {
+              "label": "MicroPython Kaynak Kodu (.py)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/ders-mola.py",
+              "filename": "ders-mola.py"
+            },
+            {
+              "label": "Fritzing Devre Dosyası (.fzz)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/ders-mola.fzz",
+              "filename": "ders-mola.fzz"
+            }
+          ],
+          "topics": [
+            "Raspberry Pi Pico",
+            "MicroPython",
+            "16×2 LCD",
+            "Butonlar ve LED’ler",
+            "GPIO",
+            "Thonny IDE",
+            "Fritzing"
+          ],
+          "sections": [
+            {
+              "heading": "Çalışma Prensibi",
+              "text": "Devre mola modunda açılır. İlk butona basıldığında yeşil LED yanar ve ekranda “TAKE A BREAK” görünür. İkinci butona basıldığında kırmızı LED yanar ve mesaj “STUDY TIME” olarak değişir. Buton bırakıldığında seçilen mod korunur."
+            },
+            {
+              "heading": "Donanım ve Yazılım",
+              "text": "MicroPython programı GP0 ve GP1 üzerindeki butonları dahili pull-up ile okur. Kırmızı LED GP2’ye, yeşil LED GP3’e bağlıdır. LCD, GP6 ve GP7 kontrol hatları ve GP8–GP11 veri hatları üzerinden 4 bit modunda sürülür."
+            }
+          ]
         }
       ]
     },
