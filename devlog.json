@@ -39,8 +39,8 @@
   "projects": [
     {
       "title": "Space Scientist",
-      "status": "itch.io'da yayında",
-      "platform": "PC / itch.io",
+      "status": "Yayında",
+      "platform": "Windows · x64",
       "icon": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/space_icon.png",
       "screenshots": [
         "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/space_1.png",
@@ -48,9 +48,18 @@
         "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/space_3.png"
       ],
       "short_description": "Uzay temalı idle/clicker PC oyunu. Kaynak üret, sistemlerini geliştir ve bilimsel araştırmalarını büyüt.",
-      "description": "Space Scientist, Godot ile geliştirilen uzay temalı idle/clicker PC oyunudur. Oyuncular kaynak üreterek sistemlerini geliştirir, bilimsel araştırmalarını büyütür ve uzayın derinliklerine doğru ilerler. Oyun itch.io üzerinde yayınlanmış durumdadır ancak geliştirme süreci devam etmektedir. Gelecekte yeni içerikler, denge güncellemeleri, geliştirilmiş sistemler ve daha fazla ilerleme mekaniği eklenmesi planlanmaktadır.",
-      "button": "itch.io Sayfasını Aç",
-      "url": "https://melihcagridayi.itch.io/space-scientist-idle-clicker"
+      "description": "Tıklayarak kaynak topla, üretimini otomatikleştir ve yeni teknolojilerin kilidini aç. Space Scientist’te hangi araştırmaya önce yatırım yapacağını seçerek uzay laboratuvarını büyütürsün.",
+      "button": "↓ Windows için indir",
+      "url": "https://github.com/klovery35/melih-devhub-data/releases/download/space-scientist-v1.0.0/SpaceScientist_Setup.exe",
+      "distribution": {
+        "mode": "free",
+        "price": 0,
+        "version": "1.0.0",
+        "bytes": 49290231,
+        "tag": "space-scientist-v1.0.0",
+        "asset": "SpaceScientist_Setup.exe",
+        "sha256": "dae76b2c10ef80c312a32688f28ee9e708c4127bcc865ce58d3e9cc593c48246"
+      }
     },
     {
       "title": "Escape Your Fear",
@@ -61,7 +70,11 @@
       "short_description": "Çok oyunculu asimetrik korku deneyimi. Görevleri tamamla, takımınla hayatta kal ve kaçış yolunu bul.",
       "description": "Escape Your Fear, çok oyunculu asimetrik korku deneyimi sunmayı hedefleyen bir PC oyunudur. Oyuncular görevleri tamamlayarak kaçmaya çalışırken gerilim, takım koordinasyonu ve hayatta kalma kararları ön plana çıkar. Oyun; görev sistemi, kurtulma mekanikleri ve kendine özgü özel oynanış sistemleri üzerine inşa edilmektedir. Atmosfer, oynanış hissi ve tekrar oynanabilirlik üzerinde aktif olarak çalışılmaktadır. Proje için oyun içi görseller, karakterler, çevre tasarımları ve genel görsel kimlik konusunda destek verebilecek bir tasarımcıya ihtiyaç vardır.",
       "button": "Yakında",
-      "url": ""
+      "url": "",
+      "distribution": {
+        "mode": "upcoming",
+        "price": null
+      }
     },
     {
       "title": "Dino Zones",
@@ -72,7 +85,11 @@
       "short_description": "Dinozor temalı stratejik kart oyunu. Kendi desteni oluştur, farklı dinozorların yeteneklerini kullan ve taktiksel karşılaşmalara gir.",
       "description": "Dino Zones, dinozor temalı stratejik bir PC kart oyunudur. Oyuncular farklı dinozor kartlarından kendi destelerini oluşturarak özel yetenekler, enerji yönetimi ve kart kombinasyonları üzerinden taktiksel karşılaşmalara girer. Proje geliştirme sürecinde temel kart ve savaş sistemlerinden günlük görevler, günlük ödüller, mağaza ve oyuncu ilerleme sistemlerine kadar genişletildi. Oyunun görsel kimliği daha sonra baştan sona yenilenerek dinozor kartları, oyuncu avatarları, ana menü, savaş alanı ve arayüzler ortak bir çizgi roman ve çizgi film tarzına geçirildi. Dino Zones aktif olarak geliştirilmeye devam etmektedir.",
       "button": "Yakında",
-      "url": ""
+      "url": "",
+      "distribution": {
+        "mode": "upcoming",
+        "price": null
+      }
     }
   ],
   "school_projects": [
