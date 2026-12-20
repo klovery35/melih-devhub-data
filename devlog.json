@@ -244,6 +244,57 @@
               "text": "MicroPython programı GP0 ve GP1 üzerindeki butonları dahili pull-up ile okur. Kırmızı LED GP2’ye, yeşil LED GP3’e bağlıdır. LCD, GP6 ve GP7 kontrol hatları ve GP8–GP11 veri hatları üzerinden 4 bit modunda sürülür."
             }
           ]
+        },
+        {
+          "id": "toprak-nemi",
+          "title": "Toprak Nemi Takip ve Uyarı Sistemi",
+          "category": "Gömülü Sistemler",
+          "symbol": "🌱",
+          "short_description": "Raspberry Pi Pico, toprak nemini LCD’de gösterir. Toprak kuruduğunda kırmızı LED ve sesli uyarı sulama zamanını hatırlatır.",
+          "description": "Roda Avşar ile EEE 313 dersi için geliştirdiğimiz bu sistemde, bitkinin sulama ihtiyacını tek bakışta görebilmek için nem sensörünü RGB LED ve 16×2 LCD ile birleştirdik.",
+          "image": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/toprak-nemi.jpg",
+          "image_heading": "Gerçek Devre Fotoğrafı",
+          "image_alt": "Breadboard üzerinde Raspberry Pi Pico, LCD ve yanan yeşil LED",
+          "image_caption": "Yeşil ışık, ölçümün nemli aralıkta olduğunu gösteriyor.",
+          "gallery": [
+            {
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/images/toprak-nemi-fritzing.png",
+              "heading": "Fritzing Devre Şeması",
+              "caption": "Nem sensörü, LCD, RGB LED ve buzzer bağlantıları."
+            }
+          ],
+          "downloads": [
+            {
+              "label": "MicroPython Kaynak Kodu (.py)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/toprak-nemi.py",
+              "filename": "toprak-nemi.py"
+            },
+            {
+              "label": "Fritzing Devre Dosyası (.fzz)",
+              "url": "https://raw.githubusercontent.com/klovery35/melih-devhub-data/main/files/toprak-nemi.fzz",
+              "filename": "toprak-nemi.fzz"
+            }
+          ],
+          "topics": [
+            "Raspberry Pi Pico",
+            "MicroPython",
+            "ADC",
+            "Kalibrasyon",
+            "16×2 LCD",
+            "RGB LED",
+            "Buzzer",
+            "Fritzing"
+          ],
+          "sections": [
+            {
+              "heading": "Ölçüm ve Kalibrasyon",
+              "text": "Pico, GP26 girişinden aldığı 16 ölçümün ortalamasını hesaplar. Kuru ve ıslak referans değerlerini kullanarak sonucu %0–100 aralığına dönüştürür. LCD’deki yüzde bu iki noktaya göre tahmini nemi gösterir."
+            },
+            {
+              "heading": "Renkler ve Sesli Uyarı",
+              "text": "Nem %30’un altındaysa LED kırmızı yanar ve buzzer iki saniyede bir kısa ses verir. %30–74 arasında yeşil, %75 ve üzerinde mavi ışık yanar. Bu iki durumda sesli uyarı kapanır."
+            }
+          ]
         }
       ]
     },
