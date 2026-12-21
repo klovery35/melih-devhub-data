@@ -90,6 +90,36 @@
         "mode": "upcoming",
         "price": null
       }
+    },
+    {
+      "title": "Smyrna",
+      "status": "Aktif geliştirme aşamasında",
+      "platform": "PC",
+      "icon": "",
+      "screenshots": [],
+      "short_description": "İzmir sokaklarında geçen bir şehir oyunu.",
+      "description": "Smyrna’da İzmir’i sokakları, kavşakları ve şehir içi trafiğiyle oyun dünyasına taşıyoruz. Godot’ta yol ağını ve araçların kavşaklardaki hareketlerini geliştiriyoruz.",
+      "button": "Yakında",
+      "url": "",
+      "distribution": {
+        "mode": "upcoming",
+        "price": null
+      }
+    },
+    {
+      "title": "The Rise of Ephesus",
+      "status": "Aktif geliştirme aşamasında",
+      "platform": "PC",
+      "icon": "",
+      "screenshots": [],
+      "short_description": "Efes Antik Kenti’nde geçen bir PC oyunu.",
+      "description": "The Rise of Ephesus’ta oyuncuları Efes Antik Kenti’ne götürüyoruz. Oyun geliştirme aşamasında. Oynanış ayrıntılarını ve ilk görüntüleri ilerleyen dönemde bu sayfada paylaşacağız.",
+      "button": "Yakında",
+      "url": "",
+      "distribution": {
+        "mode": "upcoming",
+        "price": null
+      }
     }
   ],
   "school_projects": [
