@@ -59,6 +59,12 @@
         "tag": "space-scientist-v1.0.0",
         "asset": "SpaceScientist_Setup.exe",
         "sha256": "dae76b2c10ef80c312a32688f28ee9e708c4127bcc865ce58d3e9cc593c48246"
+      },
+      "en": {
+        "short_description": "Space-themed idle/clicker PC game. Produce resources, upgrade systems and expand scientific research.",
+        "description": "Click to collect resources, automate production and unlock technologies. Choose which research to invest in and grow your space laboratory.",
+        "status": "Released",
+        "button": "↓ Download for Windows"
       }
     },
     {
@@ -74,6 +80,13 @@
       "distribution": {
         "mode": "upcoming",
         "price": null
+      },
+      "cover": "assets/escape.svg",
+      "en": {
+        "short_description": "Asymmetric multiplayer horror. Complete objectives, survive with your team and find an escape route.",
+        "description": "An asymmetric multiplayer PC horror game focused on objectives, escape mechanics, tension, teamwork and survival decisions. Atmosphere, gameplay feel and replayability are in active development. The project is seeking a designer for in-game visuals, characters, environments and visual identity.",
+        "status": "In active development",
+        "button": "Yakında"
       }
     },
     {
@@ -89,6 +102,13 @@
       "distribution": {
         "mode": "upcoming",
         "price": null
+      },
+      "cover": "assets/dino.svg",
+      "en": {
+        "short_description": "Dinosaur-themed strategy card game. Build a deck, use unique abilities and compete in tactical battles.",
+        "description": "Build decks of dinosaur cards and compete using special abilities, energy management and card combinations. Development has expanded from the core card and battle systems to daily quests, rewards, a shop and progression. The cards, avatars, menus, battlefield and interfaces have been redesigned in a unified comic/cartoon style. Development is ongoing.",
+        "status": "In active development",
+        "button": "Yakında"
       }
     },
     {
@@ -104,6 +124,13 @@
       "distribution": {
         "mode": "upcoming",
         "price": null
+      },
+      "cover": "assets/smyrna.svg",
+      "en": {
+        "short_description": "A city game set in the streets of İzmir.",
+        "description": "Smyrna brings İzmir’s streets, junctions and urban traffic into a game world. Road networks and vehicle movement through junctions are being developed in Godot.",
+        "status": "In active development",
+        "button": "Yakında"
       }
     },
     {
@@ -119,6 +146,13 @@
       "distribution": {
         "mode": "upcoming",
         "price": null
+      },
+      "cover": "assets/ephesus.svg",
+      "en": {
+        "short_description": "A PC game set in the ancient city of Ephesus.",
+        "description": "The Rise of Ephesus takes players to the ancient city of Ephesus. The game is in development; gameplay details and initial images will be shared later.",
+        "status": "In active development",
+        "button": "Yakında"
       }
     }
   ],
